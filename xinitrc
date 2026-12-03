@@ -19,10 +19,9 @@ picom &
 gammastep -O 4000 &
 
 #wallpaper
-xwallpaper --focus walls/cloud.jpg &
+xwallpaper --focus walls/winter4.png &
 
 #status bar
 slstatus &
-
 
 exec dwm
