@@ -5,6 +5,7 @@ My personal dotfiles.
 ## Preview
 
 ![preview](preview.png)
+![preview](preview2.jpg)
 
 ## Files
 
